@@ -76,4 +76,4 @@ Requires macOS or Linux and Python 3.10+. Rule templates are provided for Codex,
 
 **How ready is it?** This is a preview. All four CI jobs passed for the release, but real handoffs have only been verified in some clients. Gemini capture is optional and experimental; live testing remains paused. You do not need it to use shared project memory.
 
-[English setup](docs/QUICKSTART-EN.md) · [Detailed guide, Chinese](docs/USER-GUIDE.md) · [Security](SECURITY.md) · [MIT License](LICENSE)
+[English setup](docs/QUICKSTART-EN.md) · [Detailed guide, Chinese](docs/USER-GUIDE.md) · [Security](SECURITY.md) · [MITNC-1.0](LICENSE)
